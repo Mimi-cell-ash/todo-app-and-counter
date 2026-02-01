@@ -68,3 +68,16 @@ button.ghost {
   color: var(--accent);
   border: 2px solid var(--accent);
 }
+
+#reset-todos {
+  display: none;          
+  margin-top: 6px;
+  margin-left: auto;      
+  font-size: 0.85rem;
+  padding: 6px 14px;
+  background: transparent;
+  border: 1px solid var(--accent);
+  color: var(--accent);
+}
+
+

@@ -13,16 +13,30 @@
         <p class="value" id="count">0</p>
         <div class="row">
           <button id="decrease">-1</button>
+          <button id="decreaseBy5">-5</button>
           <button id="reset" class="ghost">Reset</button>
           <button id="increase">+1</button>
+          <button id="increaseBy5">+5</button>
         </div>
       </section>
 
       <section class="card">
-        <p>Implement TODO video here</p>
+        <h1>Things To Do</h1>
+
+        <input placeholder="What do You Want To Do?" id="todo-input">
+        <button id="add">+Save</button>
+        <p id="empty-message"> Nothing To Do</p>
+
+        <div id="todo-list"></div>
+
+
+        <button id="reset-todos">
+   Reset
+</button>
+
       </section>
     </main>
-
     <script src="app.js"></script>
+
   </body>
 </html>
